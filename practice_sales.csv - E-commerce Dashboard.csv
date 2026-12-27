@@ -1,0 +1,121 @@
+Order_ID,Order_Date,Product,Category,Region,Quantity,Unit_Price,Unit_Cost,Toatal_Sales,Total_Cost,Profit,Months
+ORD0001,26-01-2026,Pen Set,Stationery,North,3,120,$55.00,$360.00,$165.00,$195.00,Jan-26
+ORD0002,17-02-2026,USB Cable,Electronics,East,3,250,$120.00,$750.00,$360.00,$390.00,Feb-26
+ORD0003,18-05-2026,USB Cable,Electronics,North,2,250,$120.00,$500.00,$240.00,$260.00,May-26
+ORD0004,27-02-2026,Water Bottle,Home,South,2,350,$190.00,$700.00,$380.00,$320.00,Feb-26
+ORD0005,07-01-2026,Water Bottle,Home,West,3,350,$190.00,"$1,050.00",$570.00,$480.00,Jan-26
+ORD0006,28-01-2026,Desk Organizer,Home,North,4,450,$260.00,"$1,800.00","$1,040.00",$760.00,Jan-26
+ORD0007,08-04-2026,Keyboard,Electronics,North,4,1100,$730.00,"$4,400.00","$2,920.00","$1,480.00",Apr-26
+ORD0008,13-06-2026,USB Cable,Electronics,East,3,250,$120.00,$750.00,$360.00,$390.00,Jun-26
+ORD0009,08-01-2026,USB Cable,Electronics,South,3,250,$120.00,$750.00,$360.00,$390.00,Jan-26
+ORD0010,01-01-2026,Keyboard,Electronics,East,5,1100,$730.00,"$5,500.00","$3,650.00","$1,850.00",Jan-26
+ORD0011,11-03-2026,Pen Set,Stationery,North,1,120,$55.00,$120.00,$55.00,$65.00,Mar-26
+ORD0012,21-05-2026,Wireless Mouse,Electronics,East,1,650,$400.00,$650.00,$400.00,$250.00,May-26
+ORD0013,20-05-2026,USB Cable,Electronics,South,4,250,$120.00,"$1,000.00",$480.00,$520.00,May-26
+ORD0014,09-01-2026,USB Cable,Electronics,East,3,250,$120.00,$750.00,$360.00,$390.00,Jan-26
+ORD0015,17-03-2026,Wireless Mouse,Electronics,East,4,650,$400.00,"$2,600.00","$1,600.00","$1,000.00",Mar-26
+ORD0016,03-01-2026,USB Cable,Electronics,South,2,250,$120.00,$500.00,$240.00,$260.00,Jan-26
+ORD0017,10-05-2026,Wireless Mouse,Electronics,North,3,650,$400.00,"$1,950.00","$1,200.00",$750.00,May-26
+ORD0018,24-05-2026,Wireless Mouse,Electronics,South,3,650,$400.00,"$1,950.00","$1,200.00",$750.00,May-26
+ORD0019,02-01-2026,Desk Organizer,Home,West,1,450,$260.00,$450.00,$260.00,$190.00,Jan-26
+ORD0020,12-01-2026,Wireless Mouse,Electronics,East,1,650,$400.00,$650.00,$400.00,$250.00,Jan-26
+ORD0021,17-06-2026,Desk Lamp,Home,South,2,850,$510.00,"$1,700.00","$1,020.00",$680.00,Jun-26
+ORD0022,08-01-2026,Water Bottle,Home,South,1,350,$190.00,$350.00,$190.00,$160.00,Jan-26
+ORD0023,23-05-2026,Desk Organizer,Home,East,3,450,$260.00,"$1,350.00",$780.00,$570.00,May-26
+ORD0024,13-06-2026,Notebook,Stationery,East,4,180,$85.00,$720.00,$340.00,$380.00,Jun-26
+ORD0025,08-06-2026,Wireless Mouse,Electronics,West,2,650,$400.00,"$1,300.00",$800.00,$500.00,Jun-26
+ORD0026,30-01-2026,Pen Set,Stationery,North,3,120,$55.00,$360.00,$165.00,$195.00,Jan-26
+ORD0027,20-05-2026,Notebook,Stationery,North,1,180,$85.00,$180.00,$85.00,$95.00,May-26
+ORD0028,17-04-2026,USB Cable,Electronics,East,5,250,$120.00,"$1,250.00",$600.00,$650.00,Apr-26
+ORD0029,01-05-2026,Keyboard,Electronics,East,2,1100,$730.00,"$2,200.00","$1,460.00",$740.00,May-26
+ORD0030,28-06-2026,Water Bottle,Home,East,1,350,$190.00,$350.00,$190.00,$160.00,Jun-26
+ORD0031,17-06-2026,Notebook,Stationery,North,2,180,$85.00,$360.00,$170.00,$190.00,Jun-26
+ORD0032,07-01-2026,Notebook,Stationery,North,3,180,$85.00,$540.00,$255.00,$285.00,Jan-26
+ORD0033,17-01-2026,Desk Organizer,Home,West,1,450,$260.00,$450.00,$260.00,$190.00,Jan-26
+ORD0034,27-02-2026,Wireless Mouse,Electronics,South,4,650,$400.00,"$2,600.00","$1,600.00","$1,000.00",Feb-26
+ORD0035,02-01-2026,Keyboard,Electronics,North,5,1100,$730.00,"$5,500.00","$3,650.00","$1,850.00",Jan-26
+ORD0036,12-02-2026,Desk Lamp,Home,West,5,850,$510.00,"$4,250.00","$2,550.00","$1,700.00",Feb-26
+ORD0037,09-04-2026,Notebook,Stationery,East,4,180,$85.00,$720.00,$340.00,$380.00,Apr-26
+ORD0038,23-02-2026,USB Cable,Electronics,North,1,250,$120.00,$250.00,$120.00,$130.00,Feb-26
+ORD0039,18-06-2026,USB Cable,Electronics,West,4,250,$120.00,"$1,000.00",$480.00,$520.00,Jun-26
+ORD0040,09-06-2026,USB Cable,Electronics,North,2,250,$120.00,$500.00,$240.00,$260.00,Jun-26
+ORD0041,11-04-2026,Water Bottle,Home,East,1,350,$190.00,$350.00,$190.00,$160.00,Apr-26
+ORD0042,12-03-2026,Water Bottle,Home,West,3,350,$190.00,"$1,050.00",$570.00,$480.00,Mar-26
+ORD0043,23-06-2026,Notebook,Stationery,South,3,180,$85.00,$540.00,$255.00,$285.00,Jun-26
+ORD0044,26-05-2026,Desk Lamp,Home,North,1,850,$510.00,$850.00,$510.00,$340.00,May-26
+ORD0045,02-02-2026,Wireless Mouse,Electronics,West,4,650,$400.00,"$2,600.00","$1,600.00","$1,000.00",Feb-26
+ORD0046,17-04-2026,Desk Organizer,Home,South,1,450,$260.00,$450.00,$260.00,$190.00,Apr-26
+ORD0047,23-06-2026,Desk Lamp,Home,West,1,850,$510.00,$850.00,$510.00,$340.00,Jun-26
+ORD0048,08-04-2026,Notebook,Stationery,East,5,180,$85.00,$900.00,$425.00,$475.00,Apr-26
+ORD0049,15-05-2026,Keyboard,Electronics,South,2,1100,$730.00,"$2,200.00","$1,460.00",$740.00,May-26
+ORD0050,25-05-2026,Water Bottle,Home,North,5,350,$190.00,"$1,750.00",$950.00,$800.00,May-26
+ORD0051,04-02-2026,Pen Set,Stationery,South,2,120,$55.00,$240.00,$110.00,$130.00,Feb-26
+ORD0052,26-04-2026,Keyboard,Electronics,North,3,1100,$730.00,"$3,300.00","$2,190.00","$1,110.00",Apr-26
+ORD0053,08-06-2026,Keyboard,Electronics,West,5,1100,$730.00,"$5,500.00","$3,650.00","$1,850.00",Jun-26
+ORD0054,25-03-2026,Desk Lamp,Home,West,5,850,$510.00,"$4,250.00","$2,550.00","$1,700.00",Mar-26
+ORD0055,16-04-2026,USB Cable,Electronics,North,4,250,$120.00,"$1,000.00",$480.00,$520.00,Apr-26
+ORD0056,08-05-2026,Water Bottle,Home,North,5,350,$190.00,"$1,750.00",$950.00,$800.00,May-26
+ORD0057,04-04-2026,Notebook,Stationery,East,2,180,$85.00,$360.00,$170.00,$190.00,Apr-26
+ORD0058,22-05-2026,Water Bottle,Home,East,1,350,$190.00,$350.00,$190.00,$160.00,May-26
+ORD0059,10-01-2026,Desk Lamp,Home,North,2,850,$510.00,"$1,700.00","$1,020.00",$680.00,Jan-26
+ORD0060,31-01-2026,Notebook,Stationery,South,2,180,$85.00,$360.00,$170.00,$190.00,Jan-26
+ORD0061,26-03-2026,Desk Lamp,Home,South,3,850,$510.00,"$2,550.00","$1,530.00","$1,020.00",Mar-26
+ORD0062,30-04-2026,Keyboard,Electronics,West,2,1100,$730.00,"$2,200.00","$1,460.00",$740.00,Apr-26
+ORD0063,26-02-2026,Keyboard,Electronics,North,5,1100,$730.00,"$5,500.00","$3,650.00","$1,850.00",Feb-26
+ORD0064,21-04-2026,Water Bottle,Home,South,5,350,$190.00,"$1,750.00",$950.00,$800.00,Apr-26
+ORD0065,26-03-2026,Wireless Mouse,Electronics,West,2,650,$400.00,"$1,300.00",$800.00,$500.00,Mar-26
+ORD0066,08-06-2026,Desk Lamp,Home,West,1,850,$510.00,$850.00,$510.00,$340.00,Jun-26
+ORD0067,15-04-2026,Notebook,Stationery,North,5,180,$85.00,$900.00,$425.00,$475.00,Apr-26
+ORD0068,02-05-2026,Desk Organizer,Home,East,5,450,$260.00,"$2,250.00","$1,300.00",$950.00,May-26
+ORD0069,19-06-2026,Notebook,Stationery,West,1,180,$85.00,$180.00,$85.00,$95.00,Jun-26
+ORD0070,29-04-2026,Notebook,Stationery,North,4,180,$85.00,$720.00,$340.00,$380.00,Apr-26
+ORD0071,07-03-2026,Water Bottle,Home,South,2,350,$190.00,$700.00,$380.00,$320.00,Mar-26
+ORD0072,26-04-2026,Water Bottle,Home,East,2,350,$190.00,$700.00,$380.00,$320.00,Apr-26
+ORD0073,18-01-2026,Pen Set,Stationery,North,5,120,$55.00,$600.00,$275.00,$325.00,Jan-26
+ORD0074,26-06-2026,Notebook,Stationery,South,1,180,$85.00,$180.00,$85.00,$95.00,Jun-26
+ORD0075,05-03-2026,Water Bottle,Home,North,1,350,$190.00,$350.00,$190.00,$160.00,Mar-26
+ORD0076,20-01-2026,Pen Set,Stationery,West,1,120,$55.00,$120.00,$55.00,$65.00,Jan-26
+ORD0077,05-02-2026,Pen Set,Stationery,East,4,120,$55.00,$480.00,$220.00,$260.00,Feb-26
+ORD0078,06-03-2026,Keyboard,Electronics,East,3,1100,$730.00,"$3,300.00","$2,190.00","$1,110.00",Mar-26
+ORD0079,05-02-2026,Desk Organizer,Home,West,3,450,$260.00,"$1,350.00",$780.00,$570.00,Feb-26
+ORD0080,01-05-2026,Water Bottle,Home,South,4,350,$190.00,"$1,400.00",$760.00,$640.00,May-26
+ORD0081,06-05-2026,Desk Lamp,Home,North,2,850,$510.00,"$1,700.00","$1,020.00",$680.00,May-26
+ORD0082,27-05-2026,Water Bottle,Home,East,2,350,$190.00,$700.00,$380.00,$320.00,May-26
+ORD0083,16-05-2026,Water Bottle,Home,South,5,350,$190.00,"$1,750.00",$950.00,$800.00,May-26
+ORD0084,04-06-2026,Water Bottle,Home,North,3,350,$190.00,"$1,050.00",$570.00,$480.00,Jun-26
+ORD0085,30-01-2026,Desk Organizer,Home,East,3,450,$260.00,"$1,350.00",$780.00,$570.00,Jan-26
+ORD0086,21-06-2026,Wireless Mouse,Electronics,South,2,650,$400.00,"$1,300.00",$800.00,$500.00,Jun-26
+ORD0087,09-05-2026,Desk Organizer,Home,South,1,450,$260.00,$450.00,$260.00,$190.00,May-26
+ORD0088,24-05-2026,USB Cable,Electronics,South,5,250,$120.00,"$1,250.00",$600.00,$650.00,May-26
+ORD0089,01-04-2026,Desk Lamp,Home,North,5,850,$510.00,"$4,250.00","$2,550.00","$1,700.00",Apr-26
+ORD0090,25-04-2026,Desk Lamp,Home,East,5,850,$510.00,"$4,250.00","$2,550.00","$1,700.00",Apr-26
+ORD0091,28-02-2026,Water Bottle,Home,North,1,350,$190.00,$350.00,$190.00,$160.00,Feb-26
+ORD0092,23-04-2026,Desk Lamp,Home,West,3,850,$510.00,"$2,550.00","$1,530.00","$1,020.00",Apr-26
+ORD0093,09-03-2026,USB Cable,Electronics,North,2,250,$120.00,$500.00,$240.00,$260.00,Mar-26
+ORD0094,01-01-2026,Wireless Mouse,Electronics,East,1,650,$400.00,$650.00,$400.00,$250.00,Jan-26
+ORD0095,14-06-2026,USB Cable,Electronics,West,5,250,$120.00,"$1,250.00",$600.00,$650.00,Jun-26
+ORD0096,18-04-2026,Desk Organizer,Home,North,4,450,$260.00,"$1,800.00","$1,040.00",$760.00,Apr-26
+ORD0097,08-04-2026,Notebook,Stationery,North,1,180,$85.00,$180.00,$85.00,$95.00,Apr-26
+ORD0098,17-01-2026,Pen Set,Stationery,East,4,120,$55.00,$480.00,$220.00,$260.00,Jan-26
+ORD0099,10-05-2026,Water Bottle,Home,West,4,350,$190.00,"$1,400.00",$760.00,$640.00,May-26
+ORD0100,05-03-2026,Desk Lamp,Home,South,5,850,$510.00,"$4,250.00","$2,550.00","$1,700.00",Mar-26
+ORD0101,02-06-2026,Keyboard,Electronics,West,5,1100,$730.00,"$5,500.00","$3,650.00","$1,850.00",Jun-26
+ORD0102,17-01-2026,Pen Set,Stationery,West,5,120,$55.00,$600.00,$275.00,$325.00,Jan-26
+ORD0103,03-02-2026,Keyboard,Electronics,East,5,1100,$730.00,"$5,500.00","$3,650.00","$1,850.00",Feb-26
+ORD0104,27-05-2026,Keyboard,Electronics,South,5,1100,$730.00,"$5,500.00","$3,650.00","$1,850.00",May-26
+ORD0105,18-02-2026,USB Cable,Electronics,West,2,250,$120.00,$500.00,$240.00,$260.00,Feb-26
+ORD0106,15-06-2026,Water Bottle,Home,West,1,350,$190.00,$350.00,$190.00,$160.00,Jun-26
+ORD0107,04-03-2026,Keyboard,Electronics,West,2,1100,$730.00,"$2,200.00","$1,460.00",$740.00,Mar-26
+ORD0108,25-06-2026,Wireless Mouse,Electronics,North,5,650,$400.00,"$3,250.00","$2,000.00","$1,250.00",Jun-26
+ORD0109,24-06-2026,Water Bottle,Home,North,3,350,$190.00,"$1,050.00",$570.00,$480.00,Jun-26
+ORD0110,27-02-2026,Pen Set,Stationery,North,1,120,$55.00,$120.00,$55.00,$65.00,Feb-26
+ORD0111,21-01-2026,Pen Set,Stationery,North,3,120,$55.00,$360.00,$165.00,$195.00,Jan-26
+ORD0112,12-04-2026,Desk Organizer,Home,West,4,450,$260.00,"$1,800.00","$1,040.00",$760.00,Apr-26
+ORD0113,29-06-2026,Notebook,Stationery,South,4,180,$85.00,$720.00,$340.00,$380.00,Jun-26
+ORD0114,08-01-2026,Water Bottle,Home,South,5,350,$190.00,"$1,750.00",$950.00,$800.00,Jan-26
+ORD0115,08-06-2026,Desk Lamp,Home,West,2,850,$510.00,"$1,700.00","$1,020.00",$680.00,Jun-26
+ORD0116,15-03-2026,USB Cable,Electronics,West,5,250,$120.00,"$1,250.00",$600.00,$650.00,Mar-26
+ORD0117,30-05-2026,Wireless Mouse,Electronics,South,5,650,$400.00,"$3,250.00","$2,000.00","$1,250.00",May-26
+ORD0118,10-06-2026,Keyboard,Electronics,South,5,1100,$730.00,"$5,500.00","$3,650.00","$1,850.00",Jun-26
+ORD0119,22-04-2026,USB Cable,Electronics,East,3,250,$120.00,$750.00,$360.00,$390.00,Apr-26
+ORD0120,23-03-2026,Keyboard,Electronics,East,2,1100,$730.00,"$2,200.00","$1,460.00",$740.00,Mar-26
