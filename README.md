@@ -37,3 +37,5 @@ Gross Profit = Sales - Product Cost
 
 Shipping, advertising and other operating expenses
 are excluded.
+
+[View Live Dashboard](https://docs.google.com/spreadsheets/d/1asCuf06oT6wVevpzArMFPhIw4r-Wz8rEhL5NocLtd0c/edit?usp=sharing)
